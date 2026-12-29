@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>VODA 動画キャプション</title>
+<style>body{font-family:system-ui,sans-serif;margin:0;padding:16px;background:#f4f4f4;color:#111}h1{font-size:18px}section{background:#fff;border-radius:12px;padding:16px;margin:0 0 14px}
+h2{font-size:17px;margin:0 0 4px}.meta{color:#777;font-size:13px;margin:0 0 10px}.cap{white-space:pre-wrap;font-size:15px;line-height:1.5}
+button{width:100%;font-size:17px;padding:14px;border:0;border-radius:10px;background:#fe2c55;color:#fff}button.done{background:#2a9d4b}</style></head>
+<body><h1>動画のキャプション（新しい順）</h1>
+<section><h2>穿くだけで垢抜けるジーンズ</h2><p class="meta">2026-12-27 ・ v97</p>
+<p class="cap" id="c0">穿くだけで垢抜けるジーンズ。 #メンズコーデ #デニムパンツ #韓国男子 #韓国メンズ #韓国ファッション</p><button onclick="copy(0, this)">キャプションをコピー</button></section>
+<section><h2>楽なのにちゃんとして見えるスラックス</h2><p class="meta">2026-12-25 ・ v89</p>
+<p class="cap" id="c1">楽なのにちゃんとして見えるスラックス。 #メンズコーデ #スラックスコーデ #メンズファッション #垢抜け男子 #冬服</p><button onclick="copy(1, this)">キャプションをコピー</button></section>
+<section><h2>大人っぽいって言われるシャツ</h2><p class="meta">2026-12-20 ・ v81</p>
+<p class="cap" id="c2">シャツ1枚で大人っぽく見える。 #メンズコーデ #シャツコーデ #メンズ垢抜け #アメカジ #垢抜け</p><button onclick="copy(2, this)">キャプションをコピー</button></section>
+<section><h2>おしゃれって言われる冬の1枚</h2><p class="meta">2026-12-13 ・ v73</p>
+<p class="cap" id="c3">冬は1枚で決まる服を持っておくと楽。 #メンズコーデ #おしゃれ男子 #垢抜け #韓国ファッション #韓国メンズファッション</p><button onclick="copy(3, this)">キャプションをコピー</button></section>
+<script>
+function copy(i, b){var t=document.getElementById('c'+i).textContent;
+var ok=function(){b.textContent='コピーしました';b.className='done';};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){fallback(t);ok();});}else{fallback(t);ok();}}
+function fallback(t){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');document.body.removeChild(a);}
+</script></body></html>
